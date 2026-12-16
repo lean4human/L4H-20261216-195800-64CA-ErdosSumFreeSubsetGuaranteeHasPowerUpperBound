@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-195800-64CA-ErdosSumFreeSubsetGuaranteeHasPowerUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9b75448fb1ad771a2d66bcaf18580f0324a6d871d00a10592abdef7a6b3612e1",
+      "source": {
+        "revision": "1be6425917b97ba1400e6b8ce088a2ec1e09fed8",
+        "path": "README.md",
+        "sha256": "3c878ce1135c2a59edf76182255d20db3580920a98b43b723b9f4e134dce84ea",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 9, printed page 130, PDF page 14, final sentence of the paragraph defining the guaranteed size for real sets, on a power upper bound with exponent less than one.",
+        "prior_credit": "Erdős proposed the power upper bound in 1965 and restated it in 1973. Choi, Komlós and Szemerédi proved a logarithmic upper bound in 1975. Samuel Korsky claimed a lower bound in 2026 that would refute the conjecture, pending verification of the manuscript."
+      },
+      "reading": {
+        "en": {
+          "statement": "Call a finite set $B$ sum-free if no $b\\in B$ is a sum of two or more distinct elements of $B\\setminus\\{b\\}$. For each $n\\in\\mathbb{N}$, let $l(n)$ be the largest integer $k$ such that every $n$-element set of real numbers contains a sum-free subset of size at least $k$.\n\nErdős conjectured that there is a real constant $c>0$ such that $l(n)<n^{1-c}$ for every sufficiently large integer $n$.\n\nThe 1975 theorem of Choi, Komlós and Szemerédi gives $l(n)\\ll n/\\log n$. For each fixed $c>0$, the ratio of $n/\\log n$ to $n^{1-c}$ tends to infinity. A 2026 manuscript by Samuel Korsky claims $l(n)\\gg n/(\\log n)^2$, which would refute this conjecture if verified.",
+          "title": "Erdős Problem 790 on a power below one bounding the sum-free subset guarantee",
+          "value": "The formal target makes the fixed exponent and the eventual quantifier explicit, so a proof or a disproof directly answers Erdős’s conjecture."
+        },
+        "zh": {
+          "statement": "称有限集 $B$ 为无和集，如果每个 $b\\in B$ 都不能写成 $B\\setminus\\{b\\}$ 中两个或更多互异元素之和。对每个 $n\\in\\mathbb{N}$，定义 $l(n)$ 为最大的整数 $k$，使任意含 $n$ 个元素的实数集都含有大小至少为 $k$ 的无和子集。\n\n埃尔德什猜想存在实常数 $c>0$，使得对所有充分大的整数 $n$ 都有 $l(n)<n^{1-c}$。\n\n蔡、科姆洛什和塞迈雷迪在 1975 年给出 $l(n)\\ll n/\\log n$。对任意固定的 $c>0$，$n/\\log n$ 与 $n^{1-c}$ 的比值都趋于无穷。塞缪尔·科尔斯基 2026 年的手稿声称 $l(n)\\gg n/(\\log n)^2$。若这一结果得到验证，它将否定这条猜想。",
+          "title": "埃尔德什第 790 题的无和子集保证规模幂次上界猜想",
+          "value": "形式化目标明确幂指数中的固定常数和充分大这一量词，使证明或否证都能直接回答埃尔德什的猜想。"
+        }
+      }
+    }
+  }
 }
